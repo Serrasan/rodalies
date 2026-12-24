@@ -51,5 +51,5 @@ Les estacions que es poden triar són a `options` de `config.json` (A: costat de
 - Sense el Worker, GitHub no garanteix l'hora exacta de les tasques programades: l'actualització pot arribar amb 10-15 minuts de retard. L'app sempre mostra l'hora de les dades.
 - Els retards són els que publica Renfe: s'apliquen a la teva estació suposant que el tren manté el retard.
 - Al diagrama, cada tren avança segons el seu horari desplaçat pel retard conegut; amb cada actualització de dades es recol·loca. Els trens sense dades en directe surten translúcids.
-- En repositoris públics, GitHub atura les tasques programades després de 60 dies sense cap canvi al repositori. Si passa, només cal tornar a prémer *Run workflow* (o fer qualsevol canvi).
+- En repositoris públics, GitHub atura les tasques programades després de 60 dies sense cap canvi al repositori. Per evitar-ho, `keepalive.yml` fa un commit buit si passen 45 dies sense canvis. Si tot i així s'aturen, ves a *Actions → Actualitza i publica* i prem *Enable workflow*.
 - Si Renfe deixa de servir dades a GitHub, la tasca ho indica als registres i l'app mostra només els horaris programats.
